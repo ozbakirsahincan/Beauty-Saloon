@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+/**
+ * FRONTMASTER: LUXE BRUTALIST EDITORIAL
+ *
+ * Design Principles:
+ * - Oversized typography as visual element (no images needed)
+ * - High contrast black/white/gold
+ * - Asymmetric editorial grids
+ * - Extreme whitespace
+ * - Sharp structural borders
+ * - Large section numbers as design elements
+ */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+  /* === FRONTMASTER Typography === */
+  --font-display: 'Playfair Display', serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+/* === Base Reset === */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-family: var(--font-body);
+  line-height: 1.6;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  min-height: 100vh;
+}
+
+/* === FRONTMASTER Typography Scale === */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  line-height: 1.1;
+}
